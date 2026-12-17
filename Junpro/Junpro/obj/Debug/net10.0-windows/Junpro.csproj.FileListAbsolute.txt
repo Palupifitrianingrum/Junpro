@@ -1,0 +1,7 @@
+C:\Users\Kimia\Downloads\Junpro\Junpro\obj\Debug\net10.0-windows\Junpro.csproj.AssemblyReference.cache
+C:\Users\Kimia\Downloads\Junpro\Junpro\obj\Debug\net10.0-windows\Junpro.Form1.resources
+C:\Users\Kimia\Downloads\Junpro\Junpro\obj\Debug\net10.0-windows\Junpro.csproj.GenerateResource.cache
+C:\Users\Kimia\Downloads\Junpro\Junpro\obj\Debug\net10.0-windows\Junpro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kimia\Downloads\Junpro\Junpro\obj\Debug\net10.0-windows\Junpro.AssemblyInfoInputs.cache
+C:\Users\Kimia\Downloads\Junpro\Junpro\obj\Debug\net10.0-windows\Junpro.AssemblyInfo.cs
+C:\Users\Kimia\Downloads\Junpro\Junpro\obj\Debug\net10.0-windows\Junpro.csproj.CoreCompileInputs.cache
